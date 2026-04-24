@@ -1,0 +1,87 @@
+.logo {
+    width: 180px;
+}
+
+.nav-item {
+    font-size: 18px;
+}
+
+.background {
+    background: rgba(21, 26, 55, 0.7);
+}
+
+.text {
+    color: rgb(24, 24, 74);
+}
+
+.course-card {
+    width: 25opx;
+    padding: 10px;
+    margin: 0;
+    background: #e5ecfa;
+    color: rgb(23, 22, 22);
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    transform: translateY(-10px);
+    background: #064ae1;
+    color: rgb(238, 241, 244);
+}
+
+/* 
+.about-us{
+background-image: url('./assets/img/about-background.jpg');
+background-size: cover;
+background-position: top;
+overflow-x: hidden;
+
+} */
+
+.location-card {
+    max-width: 90%;
+    padding: 10px;
+    background: #fefefe;
+    color: black;
+    border-radius: 5px;
+}
+
+
+.logo-2 {
+    width: 150px;
+
+}
+
+#scroll-top {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+    background: rgb(255, 255, 255);
+    color: #f1d451;
+    padding: 10px;
+    border: none;
+    border-radius: 50%;
+
+}
+
+#scroll-top:hover {
+    background: #084298;
+}
+
+@media (max-width:768px) {
+    .location-card {
+        width: 200px;
+        margin: 0;
+        right: 20%;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+        word-break: break-all;
+    }
+
+    .location-card {
+        font-size: 13px;
+    }
+
+}
